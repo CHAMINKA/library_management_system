@@ -4,7 +4,7 @@ define('DB_HOST', 'localhost');
 define('DB_PORT', '5432');
 define('DB_NAME', 'library_management_system');
 define('DB_USER', 'postgres');
-define('DB_PASSWORD', 'newpassword123');
+define('DB_PASSWORD', 'add_your_password');
 
 try {
     $pdo = new PDO(
